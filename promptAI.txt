@@ -1,0 +1,11 @@
+Buatkan program hash table dalam bahasa Python. Program ini harus bisa melakukan tiga hal: 
+input data baru, hapus data, dan cari data. Ketika program dijalankan untuk pertama kali, 
+harus sudah otomatis tersimpan 100 angka random yang semuanya unik (tidak ada angka yang sama). 
+Gunakan teknik collision handling dengan chaining. Fungsi hash yang dipakai adalah key modulo 157. 
+Program harus menampilkan menu pilihan yang terdiri dari tambah data dengan 
+pengecekan duplikat, hapus data, cari data, tampilkan semua isi hash table dalam bentuk bucket, dan keluar. 
+Setiap operasi harus memberikan pesan sukses atau gagal. Angka random yang dihasilkan berada 
+dalam rentang 1 sampai 9999. Format tampilan isi hash table 
+seperti ini: Bucket 0: [12, 45, 78], Bucket 1: [], Bucket 2: [99], dan seterusnya. 
+Sertakan komentar pada setiap bagian penting program dan berikan contoh output ketika program dijalankan. 
+Kode harus rapi dan siap langsung dieksekusi.
